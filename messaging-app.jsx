@@ -717,7 +717,7 @@ export default function MessagingApp() {
 
                 <div style={{ marginBottom: 20 }}>
                   <div style={{ fontSize: 11, color: "var(--color-text-tertiary)", fontWeight: 500, marginBottom: 8, textTransform: "uppercase", letterSpacing: 0.5 }}>
-                    Message expiry
+                  Message expiry
                   </div>
                   <div style={{
                     padding: "10px 12px", borderRadius: 10,
